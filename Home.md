@@ -1,5 +1,5 @@
 # Wiki do projeto de Desenvolvimento de Sistemas
-Seja bem vindo a pagina inicial da WIKI de nosso projeto, aqui voce poderá visualizar todo conteúdo de nosso projeto por [fsa](fsafa)
+Seja bem vindo a pagina inicial da WIKI de nosso projeto, aqui voce poderá visualizar todo conteúdo de nosso projeto.
 
 ## Objetivo do projeto
 Sed quis diam ut dolor laoreet facilisis. Vestibulum suscipit, ante quis convallis varius, nisi purus rutrum est, sodales rutrum mi orci vel lacus. Integer vitae sollicitudin metus. Curabitur scelerisque, ligula nec mollis laoreet, neque odio aliquet neque, et imperdiet dui nibh sed urna. Donec a nibh commodo elit elementum varius eget nec nu
