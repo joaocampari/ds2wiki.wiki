@@ -16,3 +16,4 @@
 
 **Pagar os fornecedores de serviço:** transferir o dinheiro para os fornecedores.
 
+## Com essas funcionalidades, pouparia o trabalho do cliente de ir atrás de prestadores de serviço e mostraria para os prestadores quem precisa dos trabalhos.
