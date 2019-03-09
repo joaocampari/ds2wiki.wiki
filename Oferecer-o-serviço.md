@@ -1,1 +1,0 @@
-O site ofereça os serviços de acordo com os cadastros feitos por prestadores de serviços.,
