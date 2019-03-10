@@ -2,7 +2,8 @@
 Seja bem vindo a pagina inicial da WIKI de nosso projeto, aqui voce poderá visualizar todo conteúdo de nosso projeto.
 
 ## Objetivo do projeto
-Objetivo principal: o objetivo do projeto criar um intermediador entre prestadores de serviços e pessoas que buscam esses serviços. Realizando um trabalho parecido com o Uber, GetNinja, Rappi …, ou seja, ela vai receber o cadastro de pessoas que prestam algum tipo de serviço, e quando alguém precisar, a pessoa busca no site, ele realiza a contratação e encaminha pro prestador do serviço.
+Criação de um intermediador entre prestadores de serviços e pessoas que procuram por serviços. 
+Realizando um trabalho com a mesma proposta que os aplicativos Uber, GetNinja, Rappi atualmente já fazem, porém, em outro segmento.
 
 ## Tópicos
  - [Principais Funcionalidades](https://github.com/joaocampari/ds2wiki/wiki/Principais-Funcionalidades)
