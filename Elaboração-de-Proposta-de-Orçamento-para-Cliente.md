@@ -70,4 +70,4 @@
 #### Implementação
 |Nome|Descrição|
 |-|-|
-|RNF6|O Sistema deve ser utilizada a Linguagem de programação Java versão 8|
+|RNF6|O Sistema deve utilizar a linguagem Java 10|
