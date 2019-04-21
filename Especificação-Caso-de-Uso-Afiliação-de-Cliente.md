@@ -7,7 +7,7 @@
 |RN2|As contas de acesso só serão criadas após a validação do e-mail do solicitante e da aprovação da afiliação tanto de voluntários e ONGs|
 
 ## Caso de Uso - Diagrama de Caso De Uso
-[fotodocasodeuso]
+![](https://raw.githubusercontent.com/joaocampari/ds2wiki/master/diagramas/jpg/afiliacaocliente_usecase.jpg)
 
 
 ## Casos de Solicita Afiliação - Visão Cliente
