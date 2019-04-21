@@ -1,65 +1,97 @@
-# Elaboração de proposta de Orçamento para Cliente
+# Afiliação de Cliente
 
 ## Regras de Negócio Casos de Uso
 |Número|Regra de negócio|
 |-|-|
-|RN1|Só será considerado um orçamento para clientes que tenham validado a conta.|
-|RN2|Para ser considerado um prestador de serviços, deve ter validado um e-mail.|
-|RN3|Orçamento tem um prazo de 24h para ser aceito, depois disso deve ser feito outro orçamento podendo ter mudança de valores.|
-|RN4|Cliente deve ter cadastrado pelo menos um método de pagamento.|
-|RN5|Cliente deve ter cadastrado o endereço e será orçado apenas com funcionários próximos a ele.|
-
+|RNC1|As contas de acesso só serão criadas após a validação do e-mail do solicitante e da aprovação do gerente|
+|RNC2|É necessário o cliente associar ao menos um cartão de crédito na criação da conta.|
+|RNC3|O link de validação de e-mail para liberação da afiliação ficaráválido durante o período de 24 horas|
 
 ## Caso de Uso - Diagrama de Caso De Uso
+![](https://raw.githubusercontent.com/joaocampari/ds2wiki/master/diagramas/jpg/afiliacaocliente_usecase.jpg)
 
-![](https://github.com/joaocampari/ds2wiki/blob/master/diagramas/jpg/elaboracao-or%C3%A7amento.PNG)
 
 ## Casos de Solicita Afiliação - Visão Cliente
 |||
 |-|-|
-|Identificador|UC001|
-|Nome|Elaboração de Proposta de Orçamento|
-|Atores|Cliente(principal)|
-|Sumário|Informar ao Cliente o valor do serviço solicitado|
+|Identificador|UCAC001|
+|Nome|Solicita afiliação|
+|Atores|Cliente (principal)|
+|Sumário|Permitir o cliente solicitar a afiliação a plataforma|
 |Complexidade|Média|
-|Regras de negócio|RN1, RN2, RN3, RN4 e RN5|
-|Pré-condições|Cliente ter completado o cadastro de forma correta e completa|
-|Pós-condições|Ter prestadores de serviço de acordo com o que o cliente precisa<br>Cliente aceitar o valor proposto|
+|Regras de negócio|RNC1, RNC2, RNC3|
+|Pré-condições|Formulário de Afiliação de cliente exibido|
+|Pós-condições|Informação do cliente Armazenada<br>Estado da aprovação de Afiliação Registrado|
 |Pontos de inclusão|Não há|
 |Pontos de exclusão|Não há|
 
 ### Fluxo Principal
 |Ações do ator|Ações do sistema|
 |-|-|
-|1. Cliente informa quais são os trabalhos que ele precisa que sejam feitos e uma data.|2. Sistema verificar se o cliente está cadastrado de forma correta<br>3. Sistema busca prestadores de acordo com o que o cliente precisa e disponibilidade para os dias escolhidos pelo cliente, encaminha uma mensagem para os prestadores cotados.|
-|4. Cliente recebe os orçamentos disponíveis e o histórico dos prestadores que foram cotados.<br>5. Cliente informa qual foi o escolhido e envia a resposta| 6. Sistema encaminha a mensagem para o prestador escolhido<br>7. Sistema marca nas agendas tanto do cliente, do prestador e na sua base, o dia e horário planejado para aquele prestador não ter duplicidade de tarefas.|
+|1. Cliente informa seu email e CPF (CNPF, se for pessoa jurídica) e solicita afiliação|2. Sistema busca por e-mail e CPF (ou CNPJ) por cadastro anterior <br>3. Sistema exibe formulário identificação do cliente (nome, sexo, data nascimento, nacionalidade, endereço residencial e comercial, profissão) caso CNPJ exibe formulario de empresa, sistema exibe o formulário para cadastrar cartão|
+|4. Cliente preenche formulário de identificação e submete| 5. Sistema valida, efetua uma compra de validação no cartão e armazena os dados <br>6. Sistema exibe formulário de |
+|7. Cliente preenche o formulário e submete|8. Sistema valida e armazena os dados <br>9. Sistema exibe termo de compromisso com a plataforma do sistema|
+|10. Cliente aceita as diretrizes estabelecidas no termo de aceite|11. Sistema armazena o aceite e muda a situação do candidato para “Aguardando Validação” <br>12. Sistema envia e-mail de validação do e-mail do candidato <br>13. Sistema exibe mensagem solicitando a validação do e-mail informado|
+|14. Cliente acessa seu e-mail e valida o e-mail clicando no link de validação enviado por e-mail|15. Sistema atualiza situação do cliente para “Aguardando aprovação” <br>16. Sistema informa a situação do cliente que está esperando a aprovação de sua afiliação pelo sistema e deve receber liberação em breve|
 
 ### Fluxo Alternativos
+
+#### CPF/CNPJ Já cadastrado
 |Ações do ator|Ações do sistema|
 |-|-|
-|1. Cliente informa quais são os trabalhos que ele precisa que sejam feitos e uma data.|2. Sistema verificar se o cliente está cadastrado de forma correta<br>3. Sistema identifica que o cliente não cadastrou ou possui dados desatualizados.<br> 4. Sistema encaminha o formulário para o cliente atualizar|
-|5. Cliente atualiza o formulário e manda para o aplicativo.|6. Sistema verifica novamente| 6. Caso esteja correto o cadastro ele segue em frente no pedido do orçamento. <br> 7. Caso ainda esteja com algum dado errado ou faltando, o sistema reenvia o formulário para o cliente.|
+||8 - Sistema exibe a informação de que o CPF/CNPJ já está cadastrado <br>   9 - Sistema retorna para o cadastro|
 
+#### Cliente não aceita os termos da empresa
 |Ações do ator|Ações do sistema|
 |-|-|
-|1. Cliente informa quais são os trabalhos que ele precisa que sejam feitos e uma data.|2. Sistema verificar se o cliente está cadastrado de forma correta<br>3. Sistema busca prestadores de acordo com o que o cliente precisa e disponibilidade para os dias escolhidos pelo cliente.<br>4. Sistema nota que não possuem prestadores daquele serviço disponíveis na data.<br>5. Sistema manda uma mensagem pro cliente solicitando a mudança da data até encontrar uma que tenha funcionários disponíveis|
+|10 - Cliente não aceita as diretrizes estabelecidas no termo de aceite |11 - Sistema não efetua o armazenamento e solicita o usuário o aceite.|
 
+#### Cartão não é validado
 |Ações do ator|Ações do sistema|
 |-|-|
-|1. Cliente informa quais são os trabalhos que ele precisa que sejam feitos e uma data.|2. Sistema verificar se o cliente está cadastrado de forma correta<br>3. Sistema busca prestadores de acordo com o que o cliente precisa e disponibilidade para os dias escolhidos pelo cliente.<br>4. Sistema nota que não possuem prestadores para aquele serviço cadastrados.<br>5. Sistema manda uma mensagem pro cliente informando que ainda não possuem aquele serviço.|
+||5 - Sistema não consegue validar o cartão de crédito do cliente, sistema retorna informação que o cartão está errado.|
 
-### Requisitos não funcionais
-#### Usabilidade
-|Nome|Descrição|
+
+## Casos de Aprovar Afiliação - Cliente
+|||
 |-|-|
-|RNF1|O cliente deve ser capaz de solicitar o orçamento em menos de 10 minutos.|
-|RNF2|O prestador de ver todas solicitações de serviços em menos de 15 minutos.|
+|Identificador|UCAC002|
+|Nome|Aprovar afiliação|
+|Atores|Gerente (principal)|
+|Sumário|Aprovar a afiliação do cliente|
+|Complexidade|Média|
+|Regras de negócio|RNC1, RNC2, RNC3|
+|Pré-condições|Gerente com a tela de afiliações pendentes aberta <br> Cliente ter solicitado a afiliação|
+|Pós-condições|Informar o cliente sobre a solicitação de afiliação|
+|Pontos de inclusão|Não há|
+|Pontos de exclusão|Não há|
+
+### Fluxo Principal
+|Ações do ator|Ações do sistema|
+|-|-|
+|1 - Gerente busca as solicitações de afiliação| 2 - Sistema retorna as afiliações que estão pendentes|
+|3 - Gerente seleciona a solicitação desejada| 4 - Sistema exibe detalhadamente a solicitação com os dados do cliente|
+|5 - Gerente analisa a solicitação e aprova| 6 - Sistema persiste o status novo do cliente para NOVO <br> 7 - Sistema gera senha para acesso <br> 8 - Sistema envia email para cliente com sua senha nova e informando que a afiliação foi feita com sucesso. <br> 9 - Sistema informa que os dados foram salvos com sucesso <br> 10 - Sistema retorna para passo 2|
+
+### Fluxo Alternativos
+
+#### Gerente reprova afiliação
+|Ações do ator|Ações do sistema|
+|-|-|
+|5 - Gerente analsia a solicitação e reprova|6 - Sistema persiste o status do cliente para REPROVADO <br>7 - Sistema exibe formulario para gerente relatar o motivo da Rejeição|
+|8 - Gerente relata o motivo| 9 - Sistema armazena informação e envia email para cliente informando a reprovação <br> 10 - Sistema retorna para passo 2|
+
+#### Não há clientes para aprovação
+|Ações do ator|Ações do sistema|
+|-|-|
+||2 - Sistema retorna mensagem que não há clientes para aprovação <br> 3 - Sistema retorna para pagina principal|
+
 
 #### Desempenho
 |Nome|Descrição|
 |-|-|
-|RNF3|A busca no banco de dados de prestadores de serviço deve ser retornada em menos de 3 segundos.|
-|RNF4|O novo formulário preenchido pelo cliente deve ser validado em 5 segundos.|
+|RNFC3|Ao submeter o formulário deve ser salvo em 3 segundos.|
+|RNFC4|O novo formulário preenchido pelo cliente deve ser validado em 5 segundos.|
 
 
 #### Restrições de design
@@ -70,4 +102,4 @@
 #### Implementação
 |Nome|Descrição|
 |-|-|
-|RNF6|O Sistema deve utilizar a linguagem Java 10|
+|RNF6|O Sistema deve ser utlizar a Linguagem Java versão 10|
