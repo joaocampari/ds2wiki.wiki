@@ -12,7 +12,7 @@
 
 ## Caso de Uso - Diagrama de Caso De Uso
 
-![](https://github.com/joaocampari/ds2wiki/blob/master/elaboracao-or%C3%A7amento.PNG)
+![](https://github.com/joaocampari/ds2wiki/blob/master/diagramas/jpg/elaboracao-or%C3%A7amento.PNG)
 
 ## Casos de Solicita Afiliação - Visão Cliente
 |||
