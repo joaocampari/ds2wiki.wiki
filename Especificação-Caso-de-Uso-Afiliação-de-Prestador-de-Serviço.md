@@ -7,10 +7,6 @@
 |RNPS-2|Para ser considerado um prestador de serviços, deve ter um CPF validado.|
 |RNPS-3|Deve ser cadastrada no mínimo uma conta bancária.|
 |RNPS-4|O prestador de serviço deve cadastrar pelo menos um endereço.|
-|RFPS-1|O sistema deve validar o CPF do prestador de serviço.|
-|RFPS-2|O sistema deve enviar um e-mail de verificação para o prestador de serviço.|
-|RFPS-3|O sistema deve validar a conta bancária cadastrada.| 
-
 
 ## Caso de Uso - Diagrama de Caso De Uso
 
