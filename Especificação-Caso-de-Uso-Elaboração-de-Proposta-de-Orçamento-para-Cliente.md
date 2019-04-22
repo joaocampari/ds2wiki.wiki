@@ -65,7 +65,7 @@
 #### Restrições de design
 |Nome|Descrição|
 |-|-|
-|RNF5|O sistema deve ser modelado e implementado aderente aos princípios de design e implementação do paradigma orientado a objetos. Deve ser utilizado a linguagem de modelagem UML|
+|RNF5|O sistema deve ser modelado e implementado aderente aos princípios de design e implementação do paradigma orientado a objetos. Deve ser utilizado a linguagem de modelagem UML e todos seus padrões|
 
 #### Implementação
 |Nome|Descrição|
