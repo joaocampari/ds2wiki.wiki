@@ -9,6 +9,9 @@ Realizando um trabalho com a mesma proposta que os aplicativos Uber, GetNinja, R
  - [Principais Funcionalidades](https://github.com/joaocampari/ds2wiki/wiki/Principais-Funcionalidades)
  - [Diagrama de Casos de Uso ](https://github.com/joaocampari/ds2wiki/wiki/Diagramas-de-Caso-De-Uso)
  - [Diagrama de Classes de Domínio](https://github.com/joaocampari/ds2wiki/wiki/Diagramas-de-Classe-de-Dom%C3%ADnio)
+ - [Especificação Caso de Uso Afiliação de Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Cliente)
+ - [Especificação Caso de Uso Afiliação Prestador de Serviço](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Prestador-de-Servi%C3%A7o)
+ - [Especificação Caso de Uso Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Elabora%C3%A7%C3%A3o-de-Proposta-de-Or%C3%A7amento-para-Cliente)
 
 ## Professora
 Ana Claudia Rossi
