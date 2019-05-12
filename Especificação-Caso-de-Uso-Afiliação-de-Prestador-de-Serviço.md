@@ -8,10 +8,6 @@
 |RNPS-3|Deve ser cadastrada no mínimo uma conta bancária.|
 |RNPS-4|O prestador de serviço deve cadastrar pelo menos um endereço.|
 
-## Caso de Uso - Diagrama de Caso De Uso
-
-![](https://github.com/joaocampari/ds2wiki/blob/3defc92267a37e9cc13aad1dafc2ec9b9d4190cc/diagramas/jpg/afiliacaoprestador_usecase.png)
-
 ## Casos de Solicitar Afiliação - Visão Prestador de Serviços 
 |||
 |-|-|
