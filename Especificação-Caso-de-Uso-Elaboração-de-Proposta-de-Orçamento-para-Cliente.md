@@ -12,8 +12,6 @@
 
 ## Caso de Uso - Diagrama de Caso De Uso
 
-![](https://github.com/joaocampari/ds2wiki/blob/master/diagramas/jpg/elaboracao-or%C3%A7amento.PNG)
-
 ## Casos de Solicita Afiliação - Visão Cliente
 |||
 |-|-|
@@ -32,7 +30,7 @@
 |Ações do ator|Ações do sistema|
 |-|-|
 |1. Cliente informa quais são os trabalhos que ele precisa que sejam feitos e uma data.|2. Sistema verificar se o cliente está cadastrado de forma correta<br>3. Sistema busca prestadores de acordo com o que o cliente precisa e disponibilidade para os dias escolhidos pelo cliente, encaminha uma mensagem para os prestadores cotados.|
-|4. Cliente recebe os orçamentos disponíveis e o histórico dos prestadores que foram cotados.<br>5. Cliente informa qual foi o escolhido e envia a resposta| 6. Sistema encaminha a mensagem para o prestador escolhido<br>7. Sistema marca nas agendas tanto do cliente, do prestador e na sua base, o dia e horário planejado para aquele prestador não ter duplicidade de tarefas.|
+|4. Cliente recebe os orçamentos disponíveis e o histórico dos prestadores que foram cotados.<br>5.O cliente avalia e com base nisso ele decide se vai querer aceitar o orçamento de algum prestador ou não.|
 
 ### Fluxo Alternativos
 |Ações do ator|Ações do sistema|
