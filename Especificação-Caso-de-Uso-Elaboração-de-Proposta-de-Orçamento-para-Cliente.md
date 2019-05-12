@@ -9,9 +9,6 @@
 |RN4|Cliente deve ter cadastrado pelo menos um método de pagamento.|
 |RN5|Cliente deve ter cadastrado o endereço e será orçado apenas com funcionários próximos a ele.|
 
-
-## Caso de Uso - Diagrama de Caso De Uso
-
 ## Casos de Solicita Afiliação - Visão Cliente
 |||
 |-|-|
