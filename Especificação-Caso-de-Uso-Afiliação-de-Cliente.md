@@ -7,10 +7,6 @@
 |RNC2|É necessário o cliente associar ao menos um cartão de crédito na criação da conta.|
 |RNC3|O link de validação de e-mail para liberação da afiliação ficaráválido durante o período de 24 horas|
 
-## Caso de Uso - Diagrama de Caso De Uso
-![](https://raw.githubusercontent.com/joaocampari/ds2wiki/master/diagramas/jpg/afiliacaocliente_usecase.jpg)
-
-
 ## Casos de Solicita Afiliação - Visão Cliente
 |||
 |-|-|
