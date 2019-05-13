@@ -3,15 +3,23 @@ Seja bem vindo a pagina inicial da WIKI de nosso projeto, aqui voce poderá visu
 
 ## Objetivo do projeto
 Criação de um intermediador entre prestadores de serviços e pessoas que procuram por serviços. 
-Realizando um trabalho com a mesma proposta que os aplicativos Uber, GetNinja, Rappi atualmente já fazem, porém, em outro segmento.
 
 ## Tópicos
  - [Principais Funcionalidades](https://github.com/joaocampari/ds2wiki/wiki/Principais-Funcionalidades)
  - [Diagrama de Casos de Uso ](https://github.com/joaocampari/ds2wiki/wiki/Diagramas-de-Caso-De-Uso)
  - [Diagrama de Classes de Domínio](https://github.com/joaocampari/ds2wiki/wiki/Diagramas-de-Classe-de-Dom%C3%ADnio)
- - [Especificação Caso de Uso Afiliação de Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Cliente)
- - [Especificação Caso de Uso Afiliação Prestador de Serviço](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Prestador-de-Servi%C3%A7o)
- - [Especificação Caso de Uso Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Elabora%C3%A7%C3%A3o-de-Proposta-de-Or%C3%A7amento-para-Cliente)
+ - **Especificação Caso de Uso**
+     - [Afiliação de Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Cliente)
+     - [Afiliação Prestador de Serviço](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Prestador-de-Servi%C3%A7o)
+     - [Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Elabora%C3%A7%C3%A3o-de-Proposta-de-Or%C3%A7amento-para-Cliente)
+- **Diagramas de Sequência**
+     - [Afiliação Prestador de Serviço](link)
+     - [Afiliação Prestador de Serviço](link)
+     - [Afiliação de proposta de Orçamento para Cliente](link)
+- **Modelo de Classes de Projeto**
+     - [Afiliação Prestador de Serviço](link)
+     - [Afiliação Prestador de Serviço](link)
+     - [Afiliação de proposta de Orçamento para Cliente](link)
 
 ## Professora
 Ana Claudia Rossi
