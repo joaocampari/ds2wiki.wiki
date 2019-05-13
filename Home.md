@@ -19,7 +19,7 @@ Criação de um intermediador entre prestadores de serviços e pessoas que procu
 - **Modelo de Classes de Projeto**
      - [Afiliação de Cliente](link)
      - [Afiliação Prestador de Serviço](link)
-     - [Afiliação de proposta de Orçamento para Cliente](link)
+     - [Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Modelo-de-Classes-de-Projeto:-Afilia%C3%A7%C3%A3o-de-proposta-de-Or%C3%A7amento-para-Cliente)
 
 ## Professora
 Ana Claudia Rossi
