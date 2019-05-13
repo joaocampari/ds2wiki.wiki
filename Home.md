@@ -17,8 +17,8 @@ Realizando um trabalho com a mesma proposta que os aplicativos Uber, GetNinja, R
 Ana Claudia Rossi
 
 ## Grupo
-|Nome| Tia |
+|Nome| Tia | Diagrama Responsável |
 |--|--|
-| **João Vitor Campari Racchetti** | 31832350|
-| **Leonardo Eiki Oliveira** | 31826601|
-| **Lucas Henrique Sintra Lazzarini** | 31821839|
+| **João Vitor Campari Racchetti** | 31832350| Afiliação de Cliente |
+| **Leonardo Eiki Oliveira** | 31826601| Afiliação Prestador de Serviço |
+| **Lucas Henrique Sintra Lazzarini** | 31821839| Afiliação de Proposta de Orçamento para Cliente |
