@@ -13,11 +13,11 @@ Criação de um intermediador entre prestadores de serviços e pessoas que procu
      - [Afiliação Prestador de Serviço](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Afilia%C3%A7%C3%A3o-de-Prestador-de-Servi%C3%A7o)
      - [Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Especifica%C3%A7%C3%A3o-Caso-de-Uso-Elabora%C3%A7%C3%A3o-de-Proposta-de-Or%C3%A7amento-para-Cliente)
 - **Diagramas de Sequência**
-     - [filiação de Cliente](link)
+     - [Afiliação de Cliente](link)
      - [Afiliação Prestador de Serviço](link)
      - [Afiliação de proposta de Orçamento para Cliente](link)
 - **Modelo de Classes de Projeto**
-     - [filiação de Cliente](link)
+     - [Afiliação de Cliente](link)
      - [Afiliação Prestador de Serviço](link)
      - [Afiliação de proposta de Orçamento para Cliente](link)
 
