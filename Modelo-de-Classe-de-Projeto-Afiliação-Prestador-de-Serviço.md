@@ -1,3 +1,3 @@
-![](https://raw.githubusercontent.com/joaocampari/ds2wiki/master/diagramas/jpg/ClasseProjeto_SolicitarAfCliente.jpg)
+![](https://raw.githubusercontent.com/joaocampari/ds2wiki/master/diagramas/jpg/DiagramaDeClasseDePrestador.jpg)
 
-Autor: João Vitor Campari Racchetti
+Autor: Leonardo Eiki Oliveira
