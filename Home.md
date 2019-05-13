@@ -15,7 +15,7 @@ Criação de um intermediador entre prestadores de serviços e pessoas que procu
 - **Diagramas de Sequência**
      - [Afiliação de Cliente](link)
      - [Afiliação Prestador de Serviço](link)
-     - [Afiliação de proposta de Orçamento para Cliente](link)
+     - [Afiliação de proposta de Orçamento para Cliente](https://github.com/joaocampari/ds2wiki/wiki/Diagrama-de-sequ%C3%AAncias:-Afilia%C3%A7%C3%A3o-de-proposta-de-Or%C3%A7amento-para-Cliente)
 - **Modelo de Classes de Projeto**
      - [Afiliação de Cliente](link)
      - [Afiliação Prestador de Serviço](link)
