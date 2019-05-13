@@ -18,7 +18,7 @@ Ana Claudia Rossi
 
 ## Grupo
 |Nome| Tia | Diagrama Responsável |
-|--|--|
+|--|--|--|
 | **João Vitor Campari Racchetti** | 31832350| Afiliação de Cliente |
 | **Leonardo Eiki Oliveira** | 31826601| Afiliação Prestador de Serviço |
 | **Lucas Henrique Sintra Lazzarini** | 31821839| Afiliação de Proposta de Orçamento para Cliente |
